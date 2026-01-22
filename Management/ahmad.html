@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Ahmed Sammour | CTO &amp; Head of Design</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#135bec",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#0a0f1a",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    }
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        @layer base {
+            body {
+                font-family: 'Inter', sans-serif;
+            }
+            .material-symbols-outlined {
+                font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            }
+        }
+        .glass-card {
+            @apply bg-white/5 dark:bg-slate-900/40 backdrop-blur-xl border border-white/10 dark:border-slate-800/50;
+        }
+        .glow-border {
+            position: relative;
+        }
+        .glow-border::after {
+            content: '';
+            position: absolute;
+            inset: -1px;
+            background: linear-gradient(45deg, transparent, rgba(19, 91, 236, 0.4), transparent);
+            border-radius: inherit;
+            z-index: -1;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+        .glow-border:hover::after {
+            opacity: 1;
+        }
+        .hero-glow {
+            background: radial-gradient(circle at center, rgba(19, 91, 236, 0.15) 0%, transparent 70%);
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-white transition-colors duration-300 overflow-x-hidden">
+  <header class="sticky top-0 z-50 w-full border-b border-slate-200 dark:border-slate-800 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md">
+<div class="max-w-[1200px] mx-auto px-6 h-20 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="bg-[#] text-white p-2 rounded-lg">
+
+  <img 
+    src="images/logo.png" 
+    alt="my image"
+    class="w-6 h-6 object-contain"
+  >
+</div>
+
+<h2 class="text-xl font-black tracking-tight text-slate-900 dark:text-white">Flooq Tech</h2>
+</div>
+<nav class="hidden md:flex items-center gap-10">
+    <a class="text-sm font-medium hover:text-primary transition-colors" href="home.html">Home</a>
+
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#services">Services</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#management">Management</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#portfolio">Portfolio</a>
+<button onclick="window.location.href='contact.html'"
+        class="bg-primary hover:bg-primary/90 text-white px-6 py-2.5 rounded-lg text-sm font-bold transition-all shadow-lg shadow-primary/20">
+  Contact Us
+</button>
+
+</nav>
+</div>
+</header>
+<main class="pt-20">
+<section class="relative max-w-[1200px] mx-auto px-6 py-20 lg:py-5" id="about">
+<div class="absolute inset-0 hero-glow -z-10"></div>
+<div class="grid lg:grid-cols-2 gap-16 items-center">
+<div class="relative group">
+<div class="absolute -inset-4 bg-primary/20 blur-3xl rounded-full opacity-30 group-hover:opacity-50 transition-opacity"></div>
+<div class="relative aspect-[4/5] rounded-[2rem] overflow-hidden border border-slate-200 dark:border-slate-800 shadow-2xl bg-slate-900">
+<div class="w-full h-full bg-cover bg-center" style="background-image: url('55.png');"></div>
+<div class="absolute bottom-0 left-0 right-0 p-8 bg-gradient-to-t from-slate-950 to-transparent">
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full bg-white/10 backdrop-blur-md flex items-center justify-center border border-white/20 hover:bg-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-white text-xl">share</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-white/10 backdrop-blur-md flex items-center justify-center border border-white/20 hover:bg-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-white text-xl">alternate_email</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-white/10 backdrop-blur-md flex items-center justify-center border border-white/20 hover:bg-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-white text-xl">link</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-8">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 text-primary text-xs font-bold uppercase tracking-widest border border-primary/20 w-fit">
+<span class="flex h-2 w-2 rounded-full bg-primary animate-pulse"></span>
+                    Executive Leadership
+                </div>
+<div>
+<h1 class="text-5xl lg:text-7xl font-black leading-tight tracking-tight text-slate-900 dark:text-white mb-2">
+                        Ahmed <br/><span class="text-primary">Sammour</span>
+</h1>
+<p class="text-xl font-medium text-slate-500 dark:text-slate-400">CTO &amp; Head of Design at Gaza Tech</p>
+</div>
+<div class="relative">
+<span class="material-symbols-outlined absolute -left-8 -top-4 text-6xl text-primary/10 select-none">format_quote</span>
+<p class="text-2xl font-light italic text-slate-700 dark:text-slate-300 leading-relaxed">
+                        "Design is not just what it looks like and feels like. Design is how it works at its deepest architectural level."
+                    </p>
+</div>
+<div class="flex flex-wrap gap-4 pt-4">
+<button class="bg-primary hover:bg-primary/90 text-white px-8 py-4 rounded-xl text-base font-bold transition-all shadow-xl shadow-primary/30 flex items-center gap-2">
+                        Inquire about a Project
+                        <span class="material-symbols-outlined text-[20px]">mail</span>
+</button>
+<button class="bg-slate-200 dark:bg-slate-800 hover:bg-slate-300 dark:hover:bg-slate-700 text-slate-900 dark:text-white px-8 py-4 rounded-xl text-base font-bold transition-all">
+                        Download CV
+                    </button>
+</div>
+</div>
+</div>
+</section>
+<section class="max-w-[1200px] mx-auto px-6 py-20 border-t border-slate-200 dark:border-slate-800" id="mastery">
+<div class="grid lg:grid-cols-2 gap-12">
+<div class="p-10 rounded-[2.5rem] glass-card glow-border">
+<div class="flex items-center gap-4 mb-8">
+<div class="size-14 rounded-2xl bg-primary/10 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-3xl">auto_awesome</span>
+</div>
+<h2 class="text-3xl font-black">Design Mastery</h2>
+</div>
+<div class="space-y-8">
+<div>
+<h3 class="text-lg font-bold text-primary mb-2">UI/UX Strategy</h3>
+<p class="text-slate-600 dark:text-slate-400 leading-relaxed">
+                            Pioneering user-centric methodologies that bridge the gap between complex functionality and intuitive interaction. Specialized in high-fidelity prototyping and design systems.
+                        </p>
+</div>
+<div>
+<h3 class="text-lg font-bold text-primary mb-2">Product Vision</h3>
+<p class="text-slate-600 dark:text-slate-400 leading-relaxed">
+                            Translating business objectives into aesthetic digital experiences. Focusing on long-term scalability and market-disrupting visual identities.
+                        </p>
+</div>
+</div>
+</div>
+<div class="p-10 rounded-[2.5rem] glass-card glow-border">
+<div class="flex items-center gap-4 mb-8">
+<div class="size-14 rounded-2xl bg-primary/10 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-3xl">terminal</span>
+</div>
+<h2 class="text-3xl font-black">Technical Leadership</h2>
+</div>
+<div class="space-y-6">
+<div class="flex flex-col gap-2">
+<div class="flex justify-between text-sm font-bold">
+<span>System Architecture</span>
+<span>95%</span>
+</div>
+<div class="h-2 w-full bg-slate-200 dark:bg-slate-800 rounded-full overflow-hidden">
+<div class="h-full bg-primary w-[95%]"></div>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<div class="flex justify-between text-sm font-bold">
+<span>Mobile Engineering (Flutter)</span>
+<span>98%</span>
+</div>
+<div class="h-2 w-full bg-slate-200 dark:bg-slate-800 rounded-full overflow-hidden">
+<div class="h-full bg-primary w-[98%]"></div>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<div class="flex justify-between text-sm font-bold">
+<span>Full-Stack Ecosystems</span>
+<span>90%</span>
+</div>
+<div class="h-2 w-full bg-slate-200 dark:bg-slate-800 rounded-full overflow-hidden">
+<div class="h-full bg-primary w-[90%]"></div>
+</div>
+</div>
+<p class="text-slate-600 dark:text-slate-400 leading-relaxed pt-2">
+                        Directing the engineering team at Gaza Tech to deliver robust, secure, and performant applications for global enterprises.
+                    </p>
+</div>
+</div>
+</div>
+</section>
+<section class="max-w-[1200px] mx-auto px-6 py-24" id="designs">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-16">
+<div>
+<span class="text-primary font-bold uppercase tracking-widest text-xs">Portfolio</span>
+<h2 class="text-4xl font-bold text-slate-900 dark:text-white mt-2">Featured Designs</h2>
+</div>
+<button class="text-primary font-bold flex items-center gap-2 hover:gap-4 transition-all group">
+                View All Projects <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="group glass-card glow-border rounded-[2rem] overflow-hidden transition-all duration-500 hover:-translate-y-2">
+<div class="aspect-[4/3] bg-slate-800 overflow-hidden relative">
+<div class="w-full h-full transition-transform duration-700 group-hover:scale-110" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDt33x3_ZVcv6gIQvKkz5KWYkddi7Zhk9EAHsm4kteeaYrvGYFyD5XM7BLSpjkFUuWjdKo7JbkQouwdNPDseuFZsDEActqJvzCTYipoxevahyjPsS-UiHqThznL3peDhsXTM_OHUsP22-pEqdpCbvFmkdakbP53ycsbrVsnZRb89sTlS-EOtxQvsRUMLESQ2MP43dXoPmyuUqQgu5W10NQwkEgKflA8uIQ225OWKTp9cWEd_S276u8fnELMcwDxULr4U8oSP1HBcjo'); background-size: cover; background-position: center;"></div>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="bg-white text-primary px-6 py-2 rounded-full font-bold shadow-xl">View Details</span>
+</div>
+</div>
+<div class="p-8">
+<h3 class="text-xl font-bold text-slate-900 dark:text-white mb-4">SecureLink Mobile</h3>
+<div class="flex gap-2 mb-6">
+<span class="px-3 py-1 bg-primary/10 text-primary text-[10px] font-bold rounded-full uppercase">UI Strategy</span>
+<span class="px-3 py-1 bg-primary/10 text-primary text-[10px] font-bold rounded-full uppercase">Flutter</span>
+</div>
+</div>
+</div>
+<div class="group glass-card glow-border rounded-[2rem] overflow-hidden transition-all duration-500 hover:-translate-y-2">
+<div class="aspect-[4/3] bg-slate-800 overflow-hidden relative">
+<div class="w-full h-full transition-transform duration-700 group-hover:scale-110" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA0EUH--10RwrJIz4-LkN_fZ8IgyG0baFp09_MUP3ROMGYj8jeHA5zq1AsuGnLQWXoiZBaVumAOdTtImFRDIMUmWALZqn7sty55qedJp_WnSNe2cjeVCbsSbUYyFRvtbif16_bfk6-vMy1WSsqDbligAh3IQSq9zYin3hX1Psk-B0cG2xsnxHxzDYIc_ZSKi-qcbJBWXUCSLZKjf3RNc8x-vZB9CCd4wTAzfWJ-x4VuS6rorMATvjT7riIcjMm3jsG_6uyXfHQTAcM'); background-size: cover; background-position: center;"></div>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="bg-white text-primary px-6 py-2 rounded-full font-bold shadow-xl">View Details</span>
+</div>
+</div>
+<div class="p-8">
+<h3 class="text-xl font-bold text-slate-900 dark:text-white mb-4">Cloud Dashboard</h3>
+<div class="flex gap-2 mb-6">
+<span class="px-3 py-1 bg-primary/10 text-primary text-[10px] font-bold rounded-full uppercase">System Design</span>
+<span class="px-3 py-1 bg-primary/10 text-primary text-[10px] font-bold rounded-full uppercase">React</span>
+</div>
+</div>
+</div>
+<div class="group glass-card glow-border rounded-[2rem] overflow-hidden transition-all duration-500 hover:-translate-y-2">
+<div class="aspect-[4/3] bg-slate-800 overflow-hidden relative">
+<div class="w-full h-full transition-transform duration-700 group-hover:scale-110" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAW81xjeblpi40UebNx8NgN3SghWO5iSpsIRU8DQ7vMmOBzp2CG06rGO_gXX5I-8gZFS28SvfmCDl-HZ64jP0ukG-JbE9wKI2QJZ5TO6UzFVUM4RNi-zl_fNiAqMKvMXRN2EysXkvKfluso_CwanRcsk0jp7P0KgcO6HRLoaVIUSXyc6N4CXP8vIpsV6e7Fm6XXgMc1hQUnGi7fq6NKvy-_m0wycwLErmRMfY_ZcKr5jclC7CJgkVlmrq7DRHCkmEBdJbpJCSIzEhs'); background-size: cover; background-position: center;"></div>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="bg-white text-primary px-6 py-2 rounded-full font-bold shadow-xl">View Details</span>
+</div>
+</div>
+<div class="p-8">
+<h3 class="text-xl font-bold text-slate-900 dark:text-white mb-4">Apex Analytics UI</h3>
+<div class="flex gap-2 mb-6">
+<span class="px-3 py-1 bg-primary/10 text-primary text-[10px] font-bold rounded-full uppercase">Data Viz</span>
+<span class="px-3 py-1 bg-primary/10 text-primary text-[10px] font-bold rounded-full uppercase">UX Research</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="max-w-[1200px] mx-auto px-6 py-20 mb-20">
+<div class="relative overflow-hidden rounded-[3rem] bg-slate-900 text-white p-12 lg:p-24 text-center">
+<div class="absolute top-0 right-0 -translate-y-1/2 translate-x-1/2 w-[500px] h-[500px] bg-primary/20 blur-[150px] rounded-full"></div>
+<div class="relative z-10">
+<h2 class="text-4xl lg:text-5xl font-black mb-8">Let's build something <br/><span class="text-primary">extraordinary</span> together.</h2>
+<p class="text-slate-400 text-lg mb-12 max-w-xl mx-auto">
+                    Currently accepting inquiries for high-impact design and technical leadership roles.
+                </p>
+<button class="bg-primary hover:bg-primary/90 text-white px-12 py-5 rounded-2xl text-xl font-bold transition-all shadow-2xl shadow-primary/40">
+                    Start a Conversation
+                </button>
+</div>
+</div>
+</section>
+</main>
+<footer class="bg-slate-50 dark:bg-slate-950 border-t border-slate-200 dark:border-slate-800 py-12">
+<div class="max-w-[1200px] mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="flex items-center gap-3">
+<div class="bg-primary text-white p-1.5 rounded-md">
+<svg class="size-5" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M42.1739 20.1739L27.8261 5.82609C29.1366 7.13663 28.3989 10.1876 26.2002 13.7654C24.8538 15.9564 22.9595 18.3449 20.6522 20.6522C18.3449 22.9595 15.9564 24.8538 13.7654 26.2002C10.1876 28.3989 7.13663 29.1366 5.82609 27.8261L20.1739 42.1739C21.4845 43.4845 24.5355 42.7467 28.1133 40.548C30.3042 39.2016 32.6927 37.3073 35 35C37.3073 32.6927 39.2016 30.3042 40.548 28.1133C42.7467 24.5355 43.4845 21.4845 42.1739 20.1739Z" fill="currentColor"></path>
+</svg>
+</div>
+<h2 class="text-xl font-black tracking-tight text-slate-900 dark:text-white uppercase">Ahmed Samour</h2>
+</div>
+<div class="flex gap-8 text-sm font-medium text-slate-500 dark:text-slate-400">
+<a class="hover:text-primary" href="#">LinkedIn</a>
+<a class="hover:text-primary" href="#">Dribbble</a>
+<a class="hover:text-primary" href="#">GitHub</a>
+<a class="hover:text-primary" href="#">Twitter</a>
+</div>
+<div class="text-xs text-slate-500">
+            © 2024 Gaza Tech Executive Profile.
+        </div>
+</div>
+</footer>
+
+</body></html>
